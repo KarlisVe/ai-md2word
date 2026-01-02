@@ -1,0 +1,25 @@
+
+#Project
+.docx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+
+# Project Outputs
+*.docx
+
+# OS specific
+.DS_Store
+
